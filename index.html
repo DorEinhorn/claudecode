@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mindspace — Flexible Workspace Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">mind<span>space</span></a>
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#products" class="navbar__link">Products</a></li>
+        <li><a href="#why" class="navbar__link">Why Mindspace</a></li>
+        <li><a href="#locations" class="navbar__link">Locations</a></li>
+        <li><a href="products.html" class="navbar__link">All Plans</a></li>
+        <li><a href="#contact" class="btn btn--mint btn--sm">Book a Tour</a></li>
+      </ul>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <div class="hero__badge">Now in 40+ locations worldwide</div>
+        <h1 class="hero__title">Your workspace,<br />your <em>way</em></h1>
+        <p class="hero__desc lead">
+          From a single desk to an entire floor, Mindspace offers flexible
+          workspace solutions designed around how you actually work. Beautiful
+          spaces, vibrant communities, zero friction.
+        </p>
+        <div class="hero__actions">
+          <a href="products.html" class="btn btn--primary btn--lg">Explore Plans &rarr;</a>
+          <a href="#products" class="btn btn--outline btn--lg">See Products</a>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <img
+          src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80"
+          alt="Modern Mindspace coworking lounge"
+        />
+        <div class="hero__float-card">
+          <div class="icon">&#127968;</div>
+          <div class="text">
+            <strong>40+ Locations</strong>
+            <span>Across 7 countries</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Bar -->
+  <section class="section--brown">
+    <div class="container">
+      <div class="stats">
+        <div class="stat">
+          <div class="stat__number">40+</div>
+          <div class="stat__label">Global Locations</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number">15K+</div>
+          <div class="stat__label">Happy Members</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number">7</div>
+          <div class="stat__label">Countries</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number">98%</div>
+          <div class="stat__label">Satisfaction Rate</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Carousel -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <div class="section-header__subtitle">Our Products</div>
+        <h2 class="section-header__title">Workspace solutions<br />for every need</h2>
+        <p class="section-header__desc">
+          Whether you need a desk for the day or a dedicated office for your
+          growing team, we have a plan that fits. Explore our flexible
+          products below.
+        </p>
+      </div>
+
+      <div class="carousel" id="productCarousel">
+        <div class="carousel__track" id="carouselTrack">
+
+          <!-- Card 1: Daily Access -->
+          <div class="carousel__slide">
+            <article class="product-card">
+              <div class="product-card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2?w=600&q=80"
+                  alt="Person working at open coworking desk"
+                />
+                <span class="product-card__tag product-card__tag--mint">Flexible</span>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">Daily Access</h3>
+                <p class="product-card__desc">
+                  Drop in whenever inspiration strikes. Get a hot desk in any of
+                  our beautifully designed spaces with complimentary coffee,
+                  high-speed Wi-Fi, and access to community events.
+                </p>
+                <div class="product-card__price">
+                  Starting from <strong>$35</strong> /day
+                </div>
+                <div class="product-card__footer">
+                  <a href="products.html#daily-access" class="product-card__link">
+                    Learn More &rarr;
+                  </a>
+                  <a href="products.html#daily-access" class="btn btn--mint btn--sm">Get Started</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 2: Location Membership -->
+          <div class="carousel__slide">
+            <article class="product-card">
+              <div class="product-card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1556761175-4b46a572b786?w=600&q=80"
+                  alt="Dedicated desks in bright workspace"
+                />
+                <span class="product-card__tag product-card__tag--brown">Popular</span>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">Location-Based Membership</h3>
+                <p class="product-card__desc">
+                  Make one of our spaces your home base. Enjoy unlimited access
+                  to your chosen location with a dedicated desk, personal
+                  locker, and mail handling services included.
+                </p>
+                <div class="product-card__price">
+                  Starting from <strong>$350</strong> /month
+                </div>
+                <div class="product-card__footer">
+                  <a href="products.html#location-membership" class="product-card__link">
+                    Learn More &rarr;
+                  </a>
+                  <a href="products.html#location-membership" class="btn btn--mint btn--sm">Get Started</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 3: All Access Membership -->
+          <div class="carousel__slide">
+            <article class="product-card">
+              <div class="product-card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&q=80"
+                  alt="Team collaborating in premium workspace"
+                />
+                <span class="product-card__tag product-card__tag--pink">Premium</span>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">All Access Membership</h3>
+                <p class="product-card__desc">
+                  The ultimate flexibility. Work from any Mindspace location
+                  worldwide. Ideal for remote teams and frequent travelers
+                  who need a professional workspace wherever they go.
+                </p>
+                <div class="product-card__price">
+                  Starting from <strong>$550</strong> /month
+                </div>
+                <div class="product-card__footer">
+                  <a href="products.html#all-access" class="product-card__link">
+                    Learn More &rarr;
+                  </a>
+                  <a href="products.html#all-access" class="btn btn--mint btn--sm">Get Started</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 4: Meeting Rooms -->
+          <div class="carousel__slide">
+            <article class="product-card">
+              <div class="product-card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1517502884422-41eaead166d4?w=600&q=80"
+                  alt="Modern meeting room with presentation screen"
+                />
+                <span class="product-card__tag product-card__tag--mint">On-Demand</span>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">Meeting Rooms</h3>
+                <p class="product-card__desc">
+                  Book premium meeting rooms by the hour. Equipped with
+                  enterprise-grade AV, whiteboards, and catering options.
+                  Perfect for client presentations, workshops, and team
+                  off-sites.
+                </p>
+                <div class="product-card__price">
+                  Starting from <strong>$50</strong> /hour
+                </div>
+                <div class="product-card__footer">
+                  <a href="products.html#meeting-rooms" class="product-card__link">
+                    Learn More &rarr;
+                  </a>
+                  <a href="products.html#meeting-rooms" class="btn btn--mint btn--sm">Book Now</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
+
+        <!-- Carousel Controls -->
+        <div class="carousel__controls">
+          <button class="carousel__btn" id="carouselPrev" aria-label="Previous">&#8592;</button>
+          <div class="carousel__dots" id="carouselDots"></div>
+          <button class="carousel__btn" id="carouselNext" aria-label="Next">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Mindspace -->
+  <section class="section section--cream" id="why">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <div class="section-header__subtitle">Why Mindspace</div>
+        <h2 class="section-header__title">More than just a desk</h2>
+        <p class="section-header__desc">
+          We create environments that spark creativity, foster connection, and
+          fuel productivity. Here's what sets us apart.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-card__icon">&#9997;&#65039;</div>
+          <h4 class="feature-card__title">Design-Led Spaces</h4>
+          <p class="feature-card__desc">
+            Every Mindspace location is crafted by our in-house design team,
+            blending local culture with contemporary aesthetics. Each space
+            tells a unique story.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">&#128101;</div>
+          <h4 class="feature-card__title">Vibrant Community</h4>
+          <p class="feature-card__desc">
+            Join a network of innovators, entrepreneurs, and enterprise teams.
+            Our community managers host regular events, workshops, and social
+            gatherings.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">&#9889;</div>
+          <h4 class="feature-card__title">Enterprise-Ready</h4>
+          <p class="feature-card__desc">
+            Secure networks, IT support, and custom build-outs for teams of
+            any size. Our spaces meet the highest security and compliance
+            standards.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">&#127759;</div>
+          <h4 class="feature-card__title">Global Network</h4>
+          <p class="feature-card__desc">
+            Access 40+ locations across 7 countries. Your membership travels
+            with you, providing a home base in every major business hub.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">&#9749;</div>
+          <h4 class="feature-card__title">All-Inclusive Amenities</h4>
+          <p class="feature-card__desc">
+            Barista-quality coffee, high-speed internet, printing, mail
+            handling, and fully stocked kitchens. Everything you need is
+            included.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">&#128736;&#65039;</div>
+          <h4 class="feature-card__title">Flexible Terms</h4>
+          <p class="feature-card__desc">
+            No long-term commitments. Scale up or down as your business evolves
+            with month-to-month agreements and easy plan changes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Info: Workspace Culture -->
+  <section class="section">
+    <div class="container">
+      <div class="info-grid">
+        <div class="info__image">
+          <img
+            src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=700&q=80"
+            alt="Team collaborating in creative workspace"
+          />
+        </div>
+        <div class="info__content">
+          <div class="section-header">
+            <div class="section-header__subtitle">Built for Teams</div>
+            <h2 class="section-header__title">Where great work happens</h2>
+            <p class="section-header__desc">
+              Our spaces are designed to support every work style — from deep
+              focus to high-energy collaboration. With thoughtfully curated
+              zones, your team can find the right environment for every task.
+            </p>
+          </div>
+          <ul class="info__list">
+            <li class="info__list-item">
+              <span class="check">&#10003;</span>
+              <span>Quiet focus zones with acoustic treatment for deep work</span>
+            </li>
+            <li class="info__list-item">
+              <span class="check">&#10003;</span>
+              <span>Open collaboration areas designed for team brainstorming</span>
+            </li>
+            <li class="info__list-item">
+              <span class="check">&#10003;</span>
+              <span>Phone booths and private pods for calls and video meetings</span>
+            </li>
+            <li class="info__list-item">
+              <span class="check">&#10003;</span>
+              <span>Lounges and kitchens for informal conversations and breaks</span>
+            </li>
+          </ul>
+          <a href="products.html" class="btn btn--primary">Explore All Plans &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial -->
+  <section class="section section--cream">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <div class="section-header__subtitle">What Members Say</div>
+        <h2 class="section-header__title">Loved by teams worldwide</h2>
+      </div>
+      <div class="testimonial-card">
+        <p class="testimonial-card__quote">
+          "Moving our team to Mindspace was the best decision we made. The
+          community, the design, and the flexibility let us focus on what
+          matters — building our product."
+        </p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar">SL</div>
+          <div>
+            <div class="testimonial-card__name">Sarah Levinson</div>
+            <div class="testimonial-card__role">CTO, TechFlow</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Ready to find your space?</h2>
+        <p>
+          Book a free tour and experience Mindspace for yourself. Our team
+          will help you find the perfect plan for your needs.
+        </p>
+        <div class="cta-banner__actions">
+          <a href="#" class="btn btn--mint btn--lg">Book a Tour</a>
+          <a href="products.html" class="btn btn--white btn--lg">View All Plans</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">mind<span>space</span></div>
+          <p>
+            Premium flexible workspaces in the world's most exciting cities.
+            Designed for the way you work.
+          </p>
+        </div>
+        <div>
+          <div class="footer__col-title">Products</div>
+          <a href="products.html#daily-access" class="footer__link">Daily Access</a>
+          <a href="products.html#location-membership" class="footer__link">Location Membership</a>
+          <a href="products.html#all-access" class="footer__link">All Access</a>
+          <a href="products.html#meeting-rooms" class="footer__link">Meeting Rooms</a>
+        </div>
+        <div>
+          <div class="footer__col-title">Company</div>
+          <a href="#" class="footer__link">About Us</a>
+          <a href="#" class="footer__link">Careers</a>
+          <a href="#" class="footer__link">Blog</a>
+          <a href="#" class="footer__link">Press</a>
+        </div>
+        <div>
+          <div class="footer__col-title">Support</div>
+          <a href="#" class="footer__link">Contact Us</a>
+          <a href="#" class="footer__link">Help Center</a>
+          <a href="#" class="footer__link">Terms of Service</a>
+          <a href="#" class="footer__link">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 Mindspace. All rights reserved.</span>
+        <div class="footer__socials">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="Twitter">tw</a>
+          <a href="#" aria-label="Facebook">fb</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
